@@ -1,0 +1,17 @@
+desde,hacia,costo_neto
+Almacén Central,Valle Azul,40
+Almacén Central,Las Palmas,25
+Valle Azul,Cerro Alto,35
+Valle Azul,Bahía Norte,-10
+Las Palmas,Cerro Alto,50
+Las Palmas,Río Claro,45
+Cerro Alto,Bahía Norte,30
+Cerro Alto,Río Claro,60
+Cerro Alto,Almacén Central,-15
+Bahía Norte,Río Claro,-35
+Bahía Norte,Puerto Sur,55
+Río Claro,Puerto Sur,20
+Río Claro,Almacén Central,50
+Puerto Sur,Las Palmas,-20
+Puerto Sur,Almacén Central,70
+Río Claro,Cerro Alto,-5

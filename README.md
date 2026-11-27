@@ -44,7 +44,11 @@ El resultado es informativo; revise cada coincidencia manualmente.
 
 ## Carpeta `datos/`
 
-Contiene los archivos CSV de cada versión (`version-a/` y `version-b/`).
+Contiene las siguientes subcarpetas, cada una con archivos CSV:
+
+- `version-a/`
+- `version-b/`
+- `reposicion/`
 
 ---
 
